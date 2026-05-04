@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Global News Pro | Maxsus Portal</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="image-slider">
+        <div class="slider-track">
+            <img src="https://picsum.photos/800/200?random=11" alt="News">
+            <img src="https://picsum.photos/800/200?random=12" alt="News">
+            <img src="https://picsum.photos/800/200?random=13" alt="News">
+            <img src="https://picsum.photos/800/200?random=14" alt="News">
+            <!-- Takrorlash uchun -->
+            <img src="https://picsum.photos/800/200?random=11" alt="News">
+        </div>
+    </div>
+
+    <header>
+        <div class="logo">GLOBAL NEWS</div>
+        <nav id="mainNav">
+            <ul id="navList">
+                <li><a href="#">Bosh sahifa</a></li>
+                <li id="authSection">
+                    <button onclick="openModal()">Ro'yxatdan o'tish</button>
+                </li>
+            </ul>
+        </nav>
+    </header>
+
+    <div id="congrats" class="congrats-card" style="display: none;">
+        <h2>Congratulations! 🎉</h2>
+        <p>Siz muvaffaqiyatli ro'yxatdan o'tdingiz!</p>
+    </div>
+
+    <main class="news-grid">
+        <!-- 12 ta Yangilik Bloki -->
+        <section class="card" onclick="toggleDetail(1)">
+            <img src="https://picsum.photos/400/200?random=1">
+            <h3>Benzin narxi va Global Inflyatsiya</h3>
+            <p>Dunyo bo'ylab yoqilg'i narxi rekord darajaga yetdi...</p>
+            <div id="detail-1" class="detail">
+                <p>Batafsil: Bugungi kunda neft qazib olish hajmi kamayganligi sababli barcha davlatlarda narxlar 15-20% ga oshdi. Bu nafaqat transport, balki oziq-ovqat mahsulotlarining ham qimmatlashishiga olib kelmoqda. AQSH va Yevropa Ittifoqi zaxiralarni ochishni rejalashtirmoqda.</p>
+            </div>
+        </section>
+
+        <section class="card" onclick="toggleDetail(2)">
+            <img src="https://picsum.photos/400/200?random=2">
+            <h3>Futbol: Chempionlar Ligasi</h3>
+            <p>Final o'yini oldidan kutilmagan transferlar...</p>
+            <div id="detail-2" class="detail">
+                <p>Batafsil: Madridning "Real" jamoasi yangi hujumchi bilan shartnoma imzoladi. Futbol olami ushbu transferni yilning eng qimmat kelishuvi deb baholamoqda. Shuningdek, Mbappe va Xoland o'rtasidagi raqobat kuchaymoqda.</p>
+            </div>
+        </section>
+
+        <section class="card" onclick="toggleDetail(3)">
+            <img src="https://picsum.photos/400/200?random=3">
+            <h3>Yaqin Sharqdagi Urush o'choqlari</h3>
+            <p>Harbiy harakatlar va tinch aholi taqdiri...</p>
+            <div id="detail-3" class="detail">
+                <p>Batafsil: Mintaqadagi qurolli to'qnashuvlar davom etmoqda. Xalqaro hamjamiyat o't ochishni to'xtatishga chaqirmoqda, biroq tomonlar hali kelishuvga erishgani yo'q. Gumanitar yordam yo'laklari ochilishi kutilmoqda.</p>
+            </div>
+        </section>
+
+       
+        <section class="card" onclick="toggleDetail(4)"><h3>Texnologiya: AI inqilobi</h3><p>Sun'iy intellekt ish o'rinlariga qanday ta'sir qilmoqda...</p><div id="detail-4" class="detail"><p>Hozirda ChatGPT va boshqa AI modellari dasturlash va dizayn sohasini tubdan o'zgartirmoqda.</p></div></section>
+        
+        <section class="card" onclick="toggleDetail(5)"><h3>Kriptovalyuta: Bitcoin o'sishi</h3><p>Bitcoin yangi rekordni yangiladi...</p><div id="detail-5" class="detail"><p>Raqamli oltin narxi yana ko'tarila boshladi. Investorlar katta daromad kutishmoqda.</p></div></section>
+
+        <section class="card" onclick="toggleDetail(6)"><h3>Ekologiya: Muzliklar erishi</h3><p>Global isish xavfi ortmoqda...</p><div id="detail-6" class="detail"><p>Arktika muzliklarining erishi okean sathi ko'tarilishiga sabab bo'lmoqda.</p></div></section>
+
+        <section class="card" onclick="toggleDetail(7)"><h3>Kosmos: Marsga sayohat</h3><p>Ilon Mask Marsda shahar qurmoqchi...</p><div id="detail-7" class="detail"><p>Starship raketasining yangi sinovlari muvaffaqiyatli yakunlandi.</p></div></section>
+
+        <section class="card" onclick="toggleDetail(8)"><h3>Avtosanoat: Elektromobillar</h3><p>Benzinli mashinalar davri tugayaptimi?</p><div id="detail-8" class="detail"><p>Xitoy va AQSH elektromobillar ishlab chiqarishda yetakchilik qilmoqda.</p></div></section>
+
+        <section class="card" onclick="toggleDetail(9)"><h3>Tibbiyot: Saratonni davolash</h3><p>Olimlar yangi vaksina yaratishdi...</p><div id="detail-9" class="detail"><p>Gen muhandisligi yordamida og'ir kasalliklarni yengish imkoniyati paydo bo'ldi.</p></div></section>
+
+        <section class="card" onclick="toggleDetail(10)"><h3>Iqtisodiyot: Oltin narxi</h3><p>Oltin investitsiya uchun eng xavfsiz yo'lmi?</p><div id="detail-10" class="detail"><p>Markaziy banklar oltin zaxiralarini ko'paytirishni boshladi.</p></div></section>
+
+        <section class="card" onclick="toggleDetail(11)"><h3>Madaniyat: Yangi Oskar g'oliblari</h3><p>Kino olamidagi eng yaxshi asarlar...</p><div id="detail-11" class="detail"><p>Bu yilgi tanlovda dramatik filmlar ko'p ovoz to'pladi.</p></div></section>
+
+        <section class="card" onclick="toggleDetail(12)"><h3>Kiberxavfsizlik: Xakerlar hujumi</h3><p>Ma'lumotlar o'g'irlanishidan qanday saqlanish kerak?</p><div id="detail-12" class="detail"><p>Dunyoning yirik banklari kiber-hujumga uchradi. Himoyani kuchaytirish zarur.</p></div></section>
+    </main>
+
+    <div id="modal" class="modal">
+        <div class="modal-content">
+            <h3>Ro'yxatdan o'tish</h3>
+            <input type="text" id="username" placeholder="Ismingiz">
+            <input type="password" placeholder="Parol">
+            <button onclick="register()">Ro'yxatdan o'tish</button>
+        </div>
+    </div>
+<main class="news-grid">
+        <!-- 1. Benzin -->
+        <section class="card" onclick="toggleDetail(1)">
+            <img src="https://images.unsplash.com/photo-1543132220-4bf3de6e10ae?q=80&w=400&h=250&fit=crop" alt="Benzin">
+            <h3>Benzin narxi va Global Inflyatsiya</h3>
+            <p>Dunyo bo'ylab yoqilg'i narxi rekord darajaga yetdi...</p>
+            <div id="detail-1" class="detail"><p>Batafsil: Neft narxi oshishi oziq-ovqat logistikasiga ta'sir qilib, narxlarni 15% ga ko'tardi.</p></div>
+        </section>
+
+       
+        <section class="card" onclick="toggleDetail(2)">
+            <img src="https://images.unsplash.com/photo-1508098682722-e99c43a406b2?q=80&w=400&h=250&fit=crop" alt="Football">
+            <h3>Futbol: Chempionlar Ligasi</h3>
+            <p>Final o'yini oldidan kutilmagan transferlar...</p>
+            <div id="detail-2" class="detail"><p>Batafsil: Madridning "Real" jamoasi yilning eng qimmat shartnomasini imzoladi.</p></div>
+        </section>
+
+       
+        <section class="card" onclick="toggleDetail(3)">
+            <img src="https://images.unsplash.com/photo-1501139083538-0139583c060f?q=80&w=400&h=250&fit=crop" alt="War">
+            <h3>Yaqin Sharqdagi Urush o'choqlari</h3>
+            <p>Harbiy harakatlar va tinch aholi taqdiri...</p>
+            <div id="detail-3" class="detail"><p>Batafsil: Xalqaro hamjamiyat o't ochishni to'xtatish bo'yicha muzokaralar o'tkazmoqda.</p></div>
+        </section>
+
+       
+        <section class="card" onclick="toggleDetail(4)">
+            <img src="https://images.unsplash.com/photo-1677442136019-21780ecad995?q=80&w=400&h=250&fit=crop" alt="AI">
+            <h3>Texnologiya: AI inqilobi</h3>
+            <p>Sun'iy intellekt ish o'rinlariga qanday ta'sir qilmoqda...</p>
+            <div id="detail-4" class="detail"><p>Batafsil: AI endi murakkab operatsiyalarni va dasturiy kodlarni yozishda yordam bermoqda.</p></div>
+        </section>
+
+
+        <section class="card" onclick="toggleDetail(5)">
+            <img src="https://images.unsplash.com/photo-1518546305927-5a555bb7020d?q=80&w=400&h=250&fit=crop" alt="Crypto">
+            <h3>Kriptovalyuta: Bitcoin o'sishi</h3>
+            <p>Bitcoin yangi rekordni yangiladi...</p>
+            <div id="detail-5" class="detail"><p>Batafsil: Investorlar raqamli valyutalarga bo'lgan ishonchni yana tiklamoqda.</p></div>
+        </section>
+
+    
+        <section class="card" onclick="toggleDetail(6)">
+            <img src="https://images.unsplash.com/photo-1454496522488-7a8e488e8606?q=80&w=400&h=250&fit=crop" alt="Nature">
+            <h3>Ekologiya: Muzliklar erishi</h3>
+            <p>Global isish xavfi ortmoqda...</p>
+            <div id="detail-6" class="detail"><p>Batafsil: Arktika muzliklari kutilganidan 2 baravar tezroq erimoqda.</p></div>
+        </section>
+
+      
+        <section class="card" onclick="toggleDetail(7)">
+            <img src="https://images.unsplash.com/photo-1446776811953-b23d57bd21aa?q=80&w=400&h=250&fit=crop" alt="Space">
+            <h3>Kosmos: Marsga sayohat</h3>
+            <p>Ilon Mask Marsda shahar qurmoqchi...</p>
+            <div id="detail-7" class="detail"><p>Batafsil: SpaceX yangi raketa dvigatellarini muvaffaqiyatli sinovdan o'tkazdi.</p></div>
+        </section>
+
+    
+        <section class="card" onclick="toggleDetail(8)">
+            <img src="https://images.unsplash.com/photo-1593941707882-a5bba14938c7?q=80&w=400&h=250&fit=crop" alt="Electric Car">
+            <h3>Avtosanoat: Elektromobillar</h3>
+            <p>Benzinli mashinalar davri tugayaptimi?</p>
+            <div id="detail-8" class="detail"><p>Batafsil: 2030-yilga kelib ko'plab davlatlar benzinli mashinalardan voz kechadi.</p></div>
+        </section>
+
+        <section class="card" onclick="toggleDetail(9)">
+            <img src="https://images.unsplash.com/photo-1576091160550-2173dba999ef?q=80&w=400&h=250&fit=crop" alt="Medicine">
+            <h3>Tibbiyot: Saratonni davolash</h3>
+            <p>Olimlar yangi vaksina yaratishdi...</p>
+            <div id="detail-9" class="detail"><p>Batafsil: Genetik muhandislik saraton hujayralarini yo'q qilishda samarali bo'ldi.</p></div>
+        </section>
+
+     ]
+        <section class="card" onclick="toggleDetail(10)">
+            <img src="https://images.unsplash.com/photo-1610375461246-83df859d849d?q=80&w=400&h=250&fit=crop" alt="Gold">
+            <h3>Iqtisodiyot: Oltin narxi</h3>
+            <p>Oltin investitsiya uchun eng xavfsiz yo'lmi?</p>
+            <div id="detail-10" class="detail"><p>Batafsil: Inflyatsiya paytida investorlar o'z pullarini oltinga tikmoqdalar.</p></div>
+        </section>
+
+        <section class="card" onclick="toggleDetail(11)">
+            <img src="https://images.unsplash.com/photo-1485846234645-a62644f84728?q=80&w=400&h=250&fit=crop" alt="Movie">
+            <h3>Madaniyat: Yangi Oskar g'oliblari</h3>
+            <p>Kino olamidagi eng yaxshi asarlar...</p>
+            <div id="detail-11" class="detail"><p>Batafsil: Bu yilgi g'oliblik ijtimoiy dramalarga nasib etdi.</p></div>
+        </section>
+
+        <section class="card" onclick="toggleDetail(12)">
+            <img src="https://images.unsplash.com/photo-1550751827-4bd374c3f58b?q=80&w=400&h=250&fit=crop" alt="Cyber">
+            <h3>Kiberxavfsizlik: Xakerlar hujumi</h3>
+            <p>Ma'lumotlar o'g'irlanishidan qanday saqlanish kerak?</p>
+            <div id="detail-12" class="detail"><p>Batafsil: Bank tizimlarini himoya qilish uchun yangi kriptografik algoritmlar joriy etildi.</p></div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2026 Barcha huquqlar himoyalangan. Global News Portal.</p>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html>

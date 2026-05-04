@@ -1,0 +1,102 @@
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Arial', sans-serif; background: #0b0e14; color: #fff; }
+
+/* Rasmlar Karuseli - To'xtovsiz aylanadigan */
+.image-slider {
+    width: 100%;
+    overflow: hidden;
+    background: #000;
+    height: 200px;
+}
+.slider-track {
+    display: flex;
+    width: calc(800px * 5);
+    animation: scroll 15s linear infinite;
+}
+.slider-track img { width: 800px; height: 200px; object-fit: cover; }
+
+@keyframes scroll {
+    0% { transform: translateX(0); }
+    100% { transform: translateX(calc(-800px * 4)); }
+}
+
+/* Header */
+header {
+    background: #1c1f26;
+    padding: 20px 5%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-bottom: 2px solid #e94560;
+}
+.logo { color: #e94560; font-size: 28px; font-weight: bold; }
+nav ul { list-style: none; display: flex; gap: 20px; }
+nav a { color: white; text-decoration: none; font-weight: bold; }
+button { background: #e94560; color: white; border: none; padding: 10px 20px; cursor: pointer; border-radius: 5px; }
+
+/* News Cards */
+.news-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 20px;
+    padding: 40px 5%;
+}
+.card {
+    background: #16213e;
+    padding: 15px;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 1px solid #0f3460;
+}
+.card:hover { transform: scale(1.05); border-color: #e94560; }
+.card img { width: 100%; border-radius: 5px; }
+.card h3 { margin: 15px 0; color: #e94560; }
+
+/* Detail Section */
+.detail {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.5s ease-out;
+    background: #0f3460;
+    margin-top: 10px;
+    border-radius: 5px;
+}
+.detail p { padding: 15px; font-size: 0.9rem; line-height: 1.6; }
+
+/* Congratulations Card */
+.congrats-card {
+    background: #28a745;
+    text-align: center;
+    padding: 20px;
+    margin: 20px 5%;
+    border-radius: 10px;
+    animation: bounce 1s;
+}
+@keyframes bounce {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-10px); }
+}
+
+/* Modal */
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,0.8);
+    justify-content: center;
+    align-items: center;
+    z-index: 2000;
+}
+.modal-content {
+    background: #1c1f26;
+    padding: 30px;
+    border-radius: 10px;
+    text-align: center;
+}
+input { width: 100%; margin: 10px 0; padding: 10px; border-radius: 5px; border: none; }.card img {
+    width: 100%;
+    height: 200px; /* Rasmlar bo'yi bir xil */
+    object-fit: cover; /* Rasmni cho'zib yubormaslik uchun */
+    border-radius: 5px;
+}
